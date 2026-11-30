@@ -4,6 +4,7 @@
  * Description: Configure email settings to use multiple PrivateEmail.com mailboxes with a settings page for customization.
  * Version: 1.3
  * Author: SpaceFoon
+ * License: MIT
  */
 
 // Add menu item for settings page
